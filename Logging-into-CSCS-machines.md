@@ -52,20 +52,19 @@ module names as shown in the following table.
 
 There are two OpenACC-capable compilers: Cray CCE and NVIDIA PGI
 (the PrgEnv-cray environment is loaded by default).   It is important for the hackathon 
-to use the latest compiler version which is generally NOT the default.  For example, with the 
-default Cray environment, perform the following:
+to use the latest compiler version which is generally NOT the default.  Swap to the latest configuration of any programming environment (cray, gnu, intel, pgi) with
 
-`module switch cce cce/8.5.7`
+`module switch cdt cdt/18.04`
 
 If you are working with the PGI compiler, one would first have to change the environment:
 
 `module switch PrgEnv-cray PrgEnv-pgi`
 
-By default this will give you the already outdated PGI 17.5 compiler.  The latest compiler (18.4) in our possession can be loaded with:
+By default this will give you the already outdated PGI 17.5 compiler.  The latest compiler (18.7) in our possession can be loaded with:
 
 `module rm cray-libsci_acc`
 
-`PGIV=18.4`
+`PGIV=18.7`
 
 `module use /apps/common/UES/pgi/$PGIV/modulefiles`
 
@@ -74,8 +73,6 @@ By default this will give you the already outdated PGI 17.5 compiler.  The lates
 `module load pgi/$PGIV`
 
 `export PGI_VERS_STR=$PGIV.0`
-
-For this Hackathon it is possible that PGI will provide an even newer compiler version: we will give instructions on the first day. 
 
 Finally, code will only be compiled for GPUs if the following module is loaded:
 
