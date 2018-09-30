@@ -13,6 +13,8 @@ This page contains material for the EuroHack18 OpenACC hackathon, held Oct 1-5, 
 
 [[Performance Profiling]]
 
+[[Debugging with DDT]]
+
 ****
 ## Resources:
 * [SLACK](https://eurohack18.slack.com)
