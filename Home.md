@@ -35,7 +35,7 @@ This page contains material for the EuroHack18 OpenACC hackathon, held Oct 1-5, 
 * [[Utopia]]
 * [[YOGA]]
 
-# Initial Presentation (Tuesday, Oct. 2)
+## Initial Presentation (Tuesday, Oct. 2)
 
 * Send (maximum) 1 paragraph abstract to SLACK general channel.
 * Maximum 10 minutes total
