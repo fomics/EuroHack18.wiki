@@ -9,7 +9,7 @@ This page contains material for the EuroHack18 OpenACC hackathon, held Oct 1-5, 
 
 [[Copying files to/from CSCS machines]]
 
-[[Getting Started with GPU programming]]
+[[OpenACC programming]]
 
 [[Performance Profiling]]
 
