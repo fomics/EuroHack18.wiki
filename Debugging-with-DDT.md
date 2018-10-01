@@ -1,4 +1,4 @@
-Slides for EuroHack18 : scp hckXX@ela.cscs.ch:/users/hck06/DDT/slides/debugGPUCodesDaint.pdf .
+Slides for EuroHack18 : https://github.com/fomics/EuroHack18/blob/master/debugGPUCodesDaint.pdf
 
 CSCS Documentation : https://user.cscs.ch/computing/analysis/ddt/#using-ddt
 
