@@ -12,3 +12,5 @@ elasticity and so on. The GeoClaw submodule, an application based on depth-avera
 for geophysical flows, has been widely used to model tsunamis, landslides, storm surges, flooding,
 debris flows, and so on. Three dimensional ClawPack applications are currently being used for
 earthquake modeling (AMRClaw) and volcanic ash transport (ForestClaw).
+
+## [Final presentation](https://github.com/fomics/EuroHack18/blob/master/final/riemann_sweepers.pdf)
