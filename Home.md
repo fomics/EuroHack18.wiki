@@ -56,4 +56,4 @@ Suggested content for final presentation
 * Any general comments about EuroHack....
 * We need a copy of your presentation in your team Wiki above.
 
-
+## [Group photograph](https://github.com/fomics/EuroHack18/blob/master/doc/Group_photograph.pdf)
