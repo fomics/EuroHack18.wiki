@@ -12,3 +12,5 @@ accept or reject the deposition at that cell (SIMD parallelism). The probability
 depends on the local neighbors of each cells (local, simple grid communications with North, South,
 West and East neighbors). The rejected platelets are re-injected in the 1D PDEs as a boundary
 condition (reduction operation).
+
+## [Final presentation](https://github.com/fomics/EuroHack18/blob/master/final/platelets_gpu.pdf)
