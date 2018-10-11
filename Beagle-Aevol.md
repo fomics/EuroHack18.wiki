@@ -12,4 +12,4 @@ horizontal transfer).
 Aevol is written mainly in C++14 and contains around 40KLOC of code. Except the STL, we are
 relying on math and compression library.
 
-[Final presentation](https://github.com/fomics/EuroHack18/blob/master/final/beagle_aevol.pdf)
+## [Final presentation](https://github.com/fomics/EuroHack18/blob/master/final/beagle_aevol.pdf)
